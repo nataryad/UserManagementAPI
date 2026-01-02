@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\LTS\\projects\\UserManagementAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3EBB7F54-7589-485A-9F67-9B8CEF9E72E7}|UserManagementAPI.csproj|c:\\lts\\projects\\usermanagementapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3EBB7F54-7589-485A-9F67-9B8CEF9E72E7}|UserManagementAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EBB7F54-7589-485A-9F67-9B8CEF9E72E7}|UserManagementAPI.csproj|c:\\lts\\projects\\usermanagementapi\\middlewares\\requestresponseloggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EBB7F54-7589-485A-9F67-9B8CEF9E72E7}|UserManagementAPI.csproj|solutionrelative:middlewares\\requestresponseloggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EBB7F54-7589-485A-9F67-9B8CEF9E72E7}|UserManagementAPI.csproj|c:\\lts\\projects\\usermanagementapi\\middlewares\\errorhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EBB7F54-7589-485A-9F67-9B8CEF9E72E7}|UserManagementAPI.csproj|solutionrelative:middlewares\\errorhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EBB7F54-7589-485A-9F67-9B8CEF9E72E7}|UserManagementAPI.csproj|c:\\lts\\projects\\usermanagementapi\\auth\\tokenauthoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EBB7F54-7589-485A-9F67-9B8CEF9E72E7}|UserManagementAPI.csproj|solutionrelative:auth\\tokenauthoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EBB7F54-7589-485A-9F67-9B8CEF9E72E7}|UserManagementAPI.csproj|c:\\lts\\projects\\usermanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EBB7F54-7589-485A-9F67-9B8CEF9E72E7}|UserManagementAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EBB7F54-7589-485A-9F67-9B8CEF9E72E7}|UserManagementAPI.csproj|c:\\lts\\projects\\usermanagementapi\\middlewares\\tokenauthenticationmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EBB7F54-7589-485A-9F67-9B8CEF9E72E7}|UserManagementAPI.csproj|solutionrelative:middlewares\\tokenauthenticationmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EBB7F54-7589-485A-9F67-9B8CEF9E72E7}|UserManagementAPI.csproj|c:\\lts\\projects\\usermanagementapi\\repositories\\inmemoryuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EBB7F54-7589-485A-9F67-9B8CEF9E72E7}|UserManagementAPI.csproj|solutionrelative:repositories\\inmemoryuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EBB7F54-7589-485A-9F67-9B8CEF9E72E7}|UserManagementAPI.csproj|c:\\lts\\projects\\usermanagementapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EBB7F54-7589-485A-9F67-9B8CEF9E72E7}|UserManagementAPI.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EBB7F54-7589-485A-9F67-9B8CEF9E72E7}|UserManagementAPI.csproj|c:\\lts\\projects\\usermanagementapi\\dtos\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EBB7F54-7589-485A-9F67-9B8CEF9E72E7}|UserManagementAPI.csproj|solutionrelative:dtos\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EBB7F54-7589-485A-9F67-9B8CEF9E72E7}|UserManagementAPI.csproj|c:\\lts\\projects\\usermanagementapi\\dtos\\updateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EBB7F54-7589-485A-9F67-9B8CEF9E72E7}|UserManagementAPI.csproj|solutionrelative:dtos\\updateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EBB7F54-7589-485A-9F67-9B8CEF9E72E7}|UserManagementAPI.csproj|c:\\lts\\projects\\usermanagementapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EBB7F54-7589-485A-9F67-9B8CEF9E72E7}|UserManagementAPI.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EBB7F54-7589-485A-9F67-9B8CEF9E72E7}|UserManagementAPI.csproj|c:\\lts\\projects\\usermanagementapi\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EBB7F54-7589-485A-9F67-9B8CEF9E72E7}|UserManagementAPI.csproj|solutionrelative:repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\LTS\\projects\\UserManagementAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\LTS\\projects\\UserManagementAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-02T21:51:58.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TokenAuthenticationMiddleware.cs",
+              "DocumentMoniker": "C:\\LTS\\projects\\UserManagementAPI\\Middlewares\\TokenAuthenticationMiddleware.cs",
+              "RelativeDocumentMoniker": "Middlewares\\TokenAuthenticationMiddleware.cs",
+              "ToolTip": "C:\\LTS\\projects\\UserManagementAPI\\Middlewares\\TokenAuthenticationMiddleware.cs",
+              "RelativeToolTip": "Middlewares\\TokenAuthenticationMiddleware.cs",
+              "ViewState": "AQIAACMAAAAAAAAAAAAiwEUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T21:51:32.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TokenAuthOptions.cs",
+              "DocumentMoniker": "C:\\LTS\\projects\\UserManagementAPI\\Auth\\TokenAuthOptions.cs",
+              "RelativeDocumentMoniker": "Auth\\TokenAuthOptions.cs",
+              "ToolTip": "C:\\LTS\\projects\\UserManagementAPI\\Auth\\TokenAuthOptions.cs",
+              "RelativeToolTip": "Auth\\TokenAuthOptions.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T21:50:31.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ErrorHandlingMiddleware.cs",
+              "DocumentMoniker": "C:\\LTS\\projects\\UserManagementAPI\\Middlewares\\ErrorHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "Middlewares\\ErrorHandlingMiddleware.cs",
+              "ToolTip": "C:\\LTS\\projects\\UserManagementAPI\\Middlewares\\ErrorHandlingMiddleware.cs",
+              "RelativeToolTip": "Middlewares\\ErrorHandlingMiddleware.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T21:49:21.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RequestResponseLoggingMiddleware.cs",
+              "DocumentMoniker": "C:\\LTS\\projects\\UserManagementAPI\\Middlewares\\RequestResponseLoggingMiddleware.cs",
+              "RelativeDocumentMoniker": "Middlewares\\RequestResponseLoggingMiddleware.cs",
+              "ToolTip": "C:\\LTS\\projects\\UserManagementAPI\\Middlewares\\RequestResponseLoggingMiddleware.cs",
+              "RelativeToolTip": "Middlewares\\RequestResponseLoggingMiddleware.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T21:48:26.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\LTS\\projects\\UserManagementAPI\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "C:\\LTS\\projects\\UserManagementAPI\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AQIAAJEAAAAAAAAAAAAiwLYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T21:40:17.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InMemoryUserRepository.cs",
+              "DocumentMoniker": "C:\\LTS\\projects\\UserManagementAPI\\Repositories\\InMemoryUserRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\InMemoryUserRepository.cs",
+              "ToolTip": "C:\\LTS\\projects\\UserManagementAPI\\Repositories\\InMemoryUserRepository.cs",
+              "RelativeToolTip": "Repositories\\InMemoryUserRepository.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAAAC0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T21:40:04.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\LTS\\projects\\UserManagementAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\LTS\\projects\\UserManagementAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAiwDAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T20:58:47.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\LTS\\projects\\UserManagementAPI\\Repositories\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IUserRepository.cs",
+              "ToolTip": "C:\\LTS\\projects\\UserManagementAPI\\Repositories\\IUserRepository.cs",
+              "RelativeToolTip": "Repositories\\IUserRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T21:39:28.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UpdateUserDto.cs",
+              "DocumentMoniker": "C:\\LTS\\projects\\UserManagementAPI\\Dtos\\UpdateUserDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\UpdateUserDto.cs",
+              "ToolTip": "C:\\LTS\\projects\\UserManagementAPI\\Dtos\\UpdateUserDto.cs",
+              "RelativeToolTip": "Dtos\\UpdateUserDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T21:39:10.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreateUserDto.cs",
+              "DocumentMoniker": "C:\\LTS\\projects\\UserManagementAPI\\Dtos\\CreateUserDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\CreateUserDto.cs",
+              "ToolTip": "C:\\LTS\\projects\\UserManagementAPI\\Dtos\\CreateUserDto.cs",
+              "RelativeToolTip": "Dtos\\CreateUserDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T21:38:55.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\LTS\\projects\\UserManagementAPI\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\LTS\\projects\\UserManagementAPI\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAB4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T21:38:24.647Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
